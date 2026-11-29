@@ -1,0 +1,15 @@
+# Gradle и Android Studio
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+
+# Ключи подписи: никогда не коммитить
+keystore.properties
+*.jks
+*.keystore
