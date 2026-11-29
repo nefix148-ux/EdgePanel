@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Язычок</string>
+    <string name="notif_title">Язычок работает</string>
+    <string name="notif_restart_channel">Перезапуск</string>
+    <string name="notif_restart_title">Язычок остановился</string>
+    <string name="notif_restart_text">Нажми, чтобы запустить снова</string>
+    <string name="hint">Потяни язычок слева вправо, нажми «+» и добавь приложения. Долгое нажатие на значок в панели убирает его.</string>
+    <string name="btn_on">Включить</string>
+    <string name="btn_off">Выключить</string>
+    <string name="loading">Загрузка…</string>
+    <string name="add_app">Добавить приложение</string>
+    <string name="back">Назад</string>
+    <string name="handle_desc">Открыть панель Язычок</string>
+    <string name="pin_removed">Значок убран</string>
+    <string name="undo">Отменить</string>
+    <string name="hint_grant_overlay">Разреши «Поверх других окон» и вернись: панель включится сама</string>
+    <string name="hint_freeform">Запуск в окне работает только в режиме freeform: включи окна произвольной формы в «Для разработчиков» (может понадобиться перезагрузка). Иначе приложения откроются на весь экран.</string>
+    <string name="btn_dev_settings">Для разработчиков</string>
+    <string name="hint_battery">Чтобы система не выгружала панель в фоне, отключи для неё экономию батареи.</string>
+    <string name="btn_battery">Не ограничивать батарею</string>
+    <string name="err_start">Язычок не запустился</string>
+    <string name="err_overlay_permission">Язычок: нет разрешения «Поверх других окон»</string>
+    <string name="err_panel">Не удалось открыть панель</string>
+    <string name="err_launch">Не удалось запустить приложение</string>
+    <string name="err_dev_settings">Раздел «Для разработчиков» не открылся. Включи его: «О телефоне» → несколько нажатий на номер сборки</string>
+    <string name="err_battery_settings">Не удалось открыть настройки батареи</string>
+</resources>
